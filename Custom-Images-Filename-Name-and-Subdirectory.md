@@ -27,6 +27,7 @@ user can chain these patterns togetherm forming a filename that suits their use 
 | `[steps]`                      | Steps                                                | 20                                                                                                                                    |
 | `[cfg]`                        | CFG scale                                            | 7                                                                                                                                     |
 | `[sampler]`                    | Sampling method                                      | Euler a                                                                                                                               |
+| `[model_name]`                 | name of the model                                    | sd-v1-4
 | `[model_hash]`                 | Hash of the model                                    | 7460a6fa                                                                                                                              |
 | `[width]`                      | Image width                                          | 512                                                                                                                                   |
 | `[height]`                     | Image hight                                          | 512                                                                                                                                   |
@@ -68,7 +69,7 @@ note: the `Styles` mentioned above is referring to the two drop down menu below 
 this is due to Computer has a maximum file length
 
 # Add / Remove number to filename when saving
-you can remove the prefix number 
+you can remove the prefix number
 by unchecking the checkbox under
 
 `Setting` > `Saving images/grids` > `Add number to filename when saving`
@@ -93,7 +94,7 @@ Generally datetime down to seconds should be able to guarantee that file name is
 
 ```
 [datetime<%Y%m%d_%H%M%S>]-[seed]
-``` 
+```
 ```
 20221025_014350-281391998.png
 ```
